@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
 .topo {
   position: fixed; inset: 0 0 auto 0; z-index: 50;
   transition: background .35s ease, box-shadow .35s ease, padding .35s ease;
-  padding: 1.2rem 0;
+  padding: .5rem 0;
 }
 .topo .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .marca { display: flex; align-items: center; text-decoration: none; color: #fff; font-family: var(--fonte-titulo); font-weight: 600; font-size: 1.15rem; }
@@ -132,7 +132,9 @@ body.menu-aberto .topo .marca::before,
 .capa {
   position: relative; min-height: 100svh; display: flex; align-items: flex-end;
   color: #fff; overflow: hidden; padding-bottom: clamp(4rem, 10vh, 7rem);
+  padding-top: 9.5rem; /* espaço reservado para o cabeçalho fixo com o logo */
 }
+@media (max-width: 1000px) { .capa { padding-top: 8rem; } }
 .capa--curta { min-height: 62svh; }
 .capa__fundo {
   position: absolute; inset: 0; z-index: -2;
