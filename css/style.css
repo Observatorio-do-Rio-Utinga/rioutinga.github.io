@@ -240,6 +240,7 @@ body.menu-aberto .topo .marca::before,
 .cartao:hover .cartao__imagem img { transform: scale(1.07); }
 .cartao__corpo { padding: 1.6rem; flex: 1; display: flex; flex-direction: column; }
 .cartao__corpo p { color: var(--texto-suave); }
+.cartao__corpo .selo { align-self: flex-start; }
 .cartao__credito { color: var(--texto-suave); font-size: .8rem; margin: -.45rem 0 .75rem; }
 .cartao__mais { margin-top: auto; font-weight: 600; color: var(--terra); }
 .selo { display: inline-block; font-size: .75rem; font-weight: 600; padding: .25rem .7rem; border-radius: 999px; background: var(--areia); color: var(--terra); margin-bottom: .8rem; }
@@ -291,6 +292,7 @@ body.menu-aberto .topo .marca::before,
 .revelar[data-atraso="1"] { transition-delay: .12s; }
 .revelar[data-atraso="2"] { transition-delay: .24s; }
 .revelar[data-atraso="3"] { transition-delay: .36s; }
+.revelar[data-atraso="4"] { transition-delay: .48s; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
